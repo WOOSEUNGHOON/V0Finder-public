@@ -100,21 +100,21 @@ def findingV0(cveDict, key):
 
 							for tarMetas in os.listdir(metaPath + tarOSS):
 								if "[" + tarVer + "]" in tarMetas and "[ROOT]" in tarMetas:
-									with open(metaPath + tarOSS + '/' + tarMeats, 'r', encoding = "UTF-8") as tm:
+									with open(metaPath + tarOSS + '/' + tarMetas, 'r', encoding = "UTF-8") as tm:
 										tarMetaBody = ''.join(tm.readlines()).strip()
 										tarRoot.append(tarMetaBody)
 								elif "[" + tarVer + "]" in tarMetas and "[NOROOT]" in tarMetas:
-									with open(metaPath + tarOSS + '/' + tarMeats, 'r', encoding = "UTF-8") as tm:
+									with open(metaPath + tarOSS + '/' + tarMetas, 'r', encoding = "UTF-8") as tm:
 										tarMetaBody = ''.join(tm.readlines()).strip()
 										tarNoroot.append(tarMetaBody)
 
 							for comMetas in os.listdir(metaPath + comOSS):
 								if "[" + comVer + "]" in comMetas and "[ROOT]" in comMetas:
-									with open(metaPath + comOSS + '/' + comMeats, 'r', encoding = "UTF-8") as cm:
+									with open(metaPath + comOSS + '/' + comMetas, 'r', encoding = "UTF-8") as cm:
 										comMetaBody = ''.join(cm.readlines()).strip()
 										comRoot.append(comMetaBody)
 								elif "[" + comVer + "]" in comMetas and "[NOROOT]" in comMetas:
-									with open(metaPath + comOSS + '/' + comMeats, 'r', encoding = "UTF-8") as cm:
+									with open(metaPath + comOSS + '/' + comMetas, 'r', encoding = "UTF-8") as cm:
 										comMetaBody = ''.join(cm.readlines()).strip()
 										comNoroot.append(comMetaBody)
 
